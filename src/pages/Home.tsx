@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import { IonIcon, IonLabel, IonRouterOutlet, IonTabBar, IonTabButton, IonTabs, IonTitle, IonToolbar } from "@ionic/react";
 import { IonReactRouter } from "@ionic/react-router";
 import { Redirect, Route } from "react-router";
@@ -39,4 +40,41 @@ const Home: React.FC = () => {
         </IonReactRouter>
     );
 };
+=======
+import {IonContent,IonHeader,IonPage,IonTitle,IonToolbar,IonButtons,IonMenuButton} from '@ionic/react';
+
+import ExploreContainer from '../components/ExploreContainer';
+import FabComponent from '../components/FabComponent';
+import ModalComponent from '../components/ModalComponent';
+
+import './Home.css';
+
+const Home: React.FC = () => {
+  return (
+    <IonPage>
+      <IonHeader>
+        <IonToolbar>
+          <IonButtons slot="start">
+            <IonMenuButton />
+          </IonButtons>
+          <IonTitle>Home</IonTitle>
+        </IonToolbar>
+      </IonHeader>
+
+      <IonContent fullscreen>
+        <IonHeader collapse="condense">
+          <IonToolbar>
+            <IonTitle size="large">Home</IonTitle>
+          </IonToolbar>
+        </IonHeader>
+
+        <ExploreContainer />
+        <ModalComponent />
+        <FabComponent />
+      </IonContent>
+    </IonPage>
+  );
+};
+
+>>>>>>> 18e721a2075a2cea21c5d96d59905197bb7b2ef4
 export default Home;

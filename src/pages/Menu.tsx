@@ -2,14 +2,21 @@ import {IonPage,IonHeader,IonToolbar,IonTitle,IonContent,IonSplitPane,IonMenu,Io
 
 import { Redirect, Route } from "react-router-dom";
 import Home from "./Home";
+<<<<<<< HEAD
 import About from "./About";
+=======
+>>>>>>> 18e721a2075a2cea21c5d96d59905197bb7b2ef4
 import { homeOutline, logOutOutline } from "ionicons/icons";
 
 const Menu: React.FC = () => {
 
   const paths = [
+<<<<<<< HEAD
     { name: 'Home', url: '/app/home', icon: homeOutline },
     { name: 'About', url: '/app/about', icon: homeOutline }
+=======
+    { name: 'Home', url: '/app/home', icon: homeOutline }
+>>>>>>> 18e721a2075a2cea21c5d96d59905197bb7b2ef4
   ];
 
   return (
@@ -34,6 +41,7 @@ const Menu: React.FC = () => {
               </IonMenuToggle>
             ))}
 
+<<<<<<< HEAD
             <IonButton routerLink="/app/home" routerDirection="forward" expand="full">
               <IonIcon icon={homeOutline} slot="start" />
               Home
@@ -43,6 +51,8 @@ const Menu: React.FC = () => {
             About
             </IonButton>
 
+=======
+>>>>>>> 18e721a2075a2cea21c5d96d59905197bb7b2ef4
             <IonButton routerLink="/" routerDirection="back" expand="full">
               <IonIcon icon={logOutOutline} slot="start" />
               Logout
